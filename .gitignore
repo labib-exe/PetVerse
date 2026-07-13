@@ -1,0 +1,28 @@
+# WordPress & PHP project files
+/vendor/
+/node_modules/
+/.env
+/.DS_Store
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+# Composer files
+composer.lock
+# WordPress core files (if repo includes them)
+/wp-admin/
+/wp-includes/
+# Build artifacts
+/assets/css/*.map
+/assets/js/*.map
+# Generated files
+*.phpcs.xml
+*.phpstan.neon
+# Docker
+Dockerfile
+docker-compose.yml
+# CI files
+.github/
+# Misc
+*.tmp

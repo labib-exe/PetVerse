@@ -1,0 +1,9 @@
+includes:
+  - vendor/phpstan/wordpress/extension.neon
+parameters:
+  level: max
+  paths:
+    - inc
+    - *.php
+  ignoreErrors:
+    - '#Call to undefined function wp_.*#'

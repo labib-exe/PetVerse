@@ -1,0 +1,17 @@
+{
+    "name": "petverse/theme",
+    "description": "Enterprise PetVerse WordPress Theme",
+    "type": "wordpress-theme",
+    "license": "GPL-2.0-or-later",
+    "autoload": {
+        "psr-4": {
+            "PetVerse\\": "inc/"
+        }
+    },
+    "scripts": {
+        "phpcs": "vendor/bin/phpcs -p .",
+        "phpstan": "vendor/bin/phpstan analyse",
+        "test": "vendor/bin/phpunit",
+        "build": "npm run build"
+    }
+}
